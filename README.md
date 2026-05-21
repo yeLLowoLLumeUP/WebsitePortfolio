@@ -4,4 +4,4 @@ TR:PromakeAI kullanılarak oluşturulmuş bir Portfolyo tarzı Websitesi.EN: A p
 Kullanılan Prompt:
 Merhaba.Bugün sen Master Website Developer'sın.Bana gönderiğim CV'yi referans alarak bir portfolyö Websitesi oluştur.Web 4.0 a uysun.Arkaplanda dönen noktalar olsun ve mouse üstüne geldiğinde hareket etsin.Dinamik butonlara sahip olsun.
 
-https://yellowdev-com-30935.site.promake.ai/
+https://mustafa-bolukbas-36562.site.promake.ai
